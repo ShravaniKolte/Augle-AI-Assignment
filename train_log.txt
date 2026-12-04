@@ -1,0 +1,42 @@
+device=cpu train=48 val=12 classes=['robotic arm', 'gripper'] params=1,472,550
+epoch   0 | train 3.8744 | val 3.7505 | mAP50 0.000 | lr 2.00e-04 *
+epoch   1 | train 3.1853 | val 2.7963 | mAP50 0.000 | lr 8.00e-04 *
+epoch   2 | train 2.6314 | val 1.8495 | mAP50 0.504 | lr 1.40e-03 *
+epoch   3 | train 1.9915 | val 3.0509 | mAP50 0.170 | lr 2.00e-03
+epoch   4 | train 1.5428 | val 1.6256 | mAP50 0.316 | lr 1.99e-03 *
+epoch   5 | train 1.2563 | val 1.3147 | mAP50 0.625 | lr 1.96e-03 *
+epoch   6 | train 1.1495 | val 2.2269 | mAP50 0.000 | lr 1.91e-03
+epoch   7 | train 1.1063 | val 1.1817 | mAP50 0.257 | lr 1.84e-03 *
+epoch   8 | train 0.9554 | val 1.0601 | mAP50 0.419 | lr 1.76e-03 *
+epoch   9 | train 0.9119 | val 0.7541 | mAP50 0.921 | lr 1.66e-03 *
+epoch  10 | train 0.8955 | val 0.6945 | mAP50 0.893 | lr 1.55e-03 *
+epoch  11 | train 0.8586 | val 0.9099 | mAP50 0.773 | lr 1.42e-03
+epoch  12 | train 0.8318 | val 0.6877 | mAP50 0.793 | lr 1.29e-03 *
+epoch  13 | train 0.8234 | val 0.6405 | mAP50 0.919 | lr 1.15e-03 *
+epoch  14 | train 0.8687 | val 0.8339 | mAP50 0.891 | lr 1.01e-03
+epoch  15 | train 0.7911 | val 0.6145 | mAP50 0.558 | lr 8.69e-04 *
+epoch  16 | train 0.7417 | val 0.6280 | mAP50 0.919 | lr 7.31e-04
+epoch  17 | train 0.7362 | val 0.5884 | mAP50 0.917 | lr 5.99e-04 *
+epoch  18 | train 0.7500 | val 0.5784 | mAP50 0.915 | lr 4.75e-04 *
+epoch  19 | train 0.6637 | val 0.5275 | mAP50 0.918 | lr 3.62e-04 *
+epoch  20 | train 0.6699 | val 0.5249 | mAP50 0.915 | lr 2.62e-04 *
+epoch  21 | train 0.6147 | val 0.4722 | mAP50 0.919 | lr 1.77e-04 *
+epoch  22 | train 0.5837 | val 0.4728 | mAP50 0.919 | lr 1.09e-04
+epoch  23 | train 0.6760 | val 0.4709 | mAP50 0.919 | lr 6.01e-05 *
+epoch  24 | train 0.6747 | val 0.4712 | mAP50 0.919 | lr 3.01e-05
+{
+  "epochs_run": 25,
+  "stopped_early": false,
+  "best_epoch": 23,
+  "best_val_loss": 0.4708988666534424,
+  "map50_at_best_epoch": 0.9194444444444445,
+  "num_parameters": 1472550,
+  "device": "cpu",
+  "seed": 42,
+  "class_names": [
+    "robotic arm",
+    "gripper"
+  ],
+  "n_train": 48,
+  "n_val": 12
+}

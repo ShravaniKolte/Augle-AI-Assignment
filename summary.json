@@ -1,0 +1,16 @@
+{
+  "epochs_run": 25,
+  "stopped_early": false,
+  "best_epoch": 23,
+  "best_val_loss": 0.4708988666534424,
+  "map50_at_best_epoch": 0.9194444444444445,
+  "num_parameters": 1472550,
+  "device": "cpu",
+  "seed": 42,
+  "class_names": [
+    "robotic arm",
+    "gripper"
+  ],
+  "n_train": 48,
+  "n_val": 12
+}
