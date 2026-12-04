@@ -1,0 +1,24 @@
+# Core numerics / vision
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow==10.4.0
+requests==2.32.3
+pycocotools==2.0.8
+
+# Phase 1: scraping + zero-shot annotation (Grounding DINO via transformers)
+playwright==1.49.1
+transformers==4.46.3
+
+# Phase 2: PyTorch training + TensorBoard tracking
+torch==2.5.1
+torchvision==0.20.1
+tensorboard==2.18.0
+
+# Phase 3: RAG auditor (embeddings + LLM tool calling)
+scikit-learn==1.5.2
+sentence-transformers==3.3.1
+anthropic==2.17.0
+
+# Tests / lint
+pytest==8.3.3
+flake8==7.1.1
